@@ -1,150 +1,364 @@
-##  Adventure Works Business Performance Dashboard | Excel, SQL, Power BI 
+# 🚲 AdventureWorks Business Performance Analysis | Excel, SQL & Power BI
 
-### OBJECTIVE
-To analyze Adventure Works retail sales data end-to-end using Excel, SQL, and Power BI and deliver actionable business insights on revenue, profitability, product performance, and regional trends for data-driven decision-making.
+## 📌 Project Overview
 
-### TABLE OF CONTENTS
+This end-to-end data analytics project focuses on analyzing AdventureWorks sales data to evaluate business performance, sales trends, product profitability and customer distribution.
 
-- [Project Overview](#project-overview)
-- [Problem Statement](#problem-statement)
-- [Dataset](#dataset)
-- [Tools & Technologies](#tools--technologies)
-- [Dashboards](#dashboards)
-- [Business Insights & Key Findings](#business-insights--key-findings)
-- [ Recommendations](#recommendations)
-- [Result & Conclusion](#result--conclusion)
-- [Author](#author)
----
-### PROJECT OVERVIEW
-This project analyzes the Adventure Works dataset using a complete analytics workflow:
-➡️ Data understanding in Excel
-➡️ Data preparation and modeling in SQL
-➡️ Interactive dashboard creation in Power BI
-Three dashboards were built:
-1. Executive Overview Dashboard
-2. Sales Analysis Dashboard
-3. Profit & Product Insights Dashboard
+The project uses Microsoft Excel, SQL and Power BI to transform sales data into meaningful business insights and support data-driven decision-making.
 
-These dashboards provide a comprehensive view of business performance across time, products, customers, and regions.
-
----
-### PROBLEM STATEMENT
-Businesses generate large volumes of sales data, but without analysis it is difficult to understand:
-
-• Which products drive revenue  
-• Which regions perform best  
-• Why profit fluctuates  
-• Where business risks exist  
-
-This project addresses these challenges through structured analysis and visualization.
-
----
-###  DATASET
-**Dataset:**  Adventure Works Sales Data  
-**Domain:**  Retail / E-Commerce  
-**Type:**  Transactional Sales Data 
-
- **Includes** -  
-- **60k +** Orders and revenue data   
-- Product categories & subcategories 
-- Customer demographics 
-- Regional performance 
-- Cost and profit information  
-
----
-###  TOOLS & TECHNOLOGIES
-
-• Microsoft Excel — Data understanding & preparation  
-• SQL — Data integration, transformation, KPI analysis  
-• Power BI — Visualization & dashboard development  
-####  METHODS & WORKFLOW -
-- Data Understanding (Excel) - Reviewed dataset structure, columns, relationships, and formats; standardized date formats and column names.
-- Data Preparation (Excel → CSV) - Converted Excel files to UTF-8 CSV format for database import.
-- Data Integration (SQL)  - Merged fact tables using UNION ALL, joined with dimension tables, and created a master sales table.
-- Data Analysis (SQL)  - Calculated KPIs, validated metrics, and identified trends using analytical queries.
-- Visualization (Power BI)  - Built interactive dashboards with KPIs, drill-downs, filters, and navigation.
----
-##  DASHBOARDS
-
-###  EXECUTIVE OVERVIEW
-![image alt](https://github.com/shailygupta-05/adventureworks_business_performance_analysis_excel_sql_powerbi/blob/26f36f6372550156037cfdea6123bffbfa18eee8/Dashboard_Screenshots/Executive%20Overview.png)
-Includes:
-• KPIs — Revenue, Net Profit, Orders, Customers, Profit Margin  
-• Sales Trend Over Time (drill-down enabled)  
-• Sales vs Profit Comparison  
-• Sales by Gender  
-• Interactive slicers (Year, Category)
+An interactive Power BI dashboard was developed to provide a comprehensive overview of business performance across products, categories, customers, regions and time periods.
 
 ---
 
-### SALES ANALYSIS DASHBOARD
-![image alt](https://github.com/shailygupta-05/adventureworks_business_performance_analysis_excel_sql_powerbi/blob/7064272910b3e1814a63d95e41e9ed7953d1430b/Dashboard_Screenshots/Sales%20Analysis.png)
-Includes:
-• KPIs — Revenue, Orders, Avg Order Value, Sales Growth  
-• Sales by Category  
-• Sales by Subcategory  
-• Sales by Region  
-• Top 10 Products by Sales  
-• Bottom 10 Products by Sales  
+## 🎯 Business Problem & Objectives
+
+Businesses need to monitor sales performance, evaluate profitability and identify high-performing products and markets to support effective business strategies.
+
+The primary objectives of this project are:
+
+- Monitor overall sales, profit, orders and customer performance.
+- Analyze historical sales trends.
+- Evaluate sales distribution across product categories, subcategories and regions.
+- Identify the top-performing products by sales and profit.
+- Compare profitability and profit margins across regions.
+- Develop an interactive dashboard for business performance monitoring.
 
 ---
 
-### PROFIT & PRODUCT INSIGHTS DASHBOARD
-![image alt](https://github.com/shailygupta-05/adventureworks_business_performance_analysis_excel_sql_powerbi/blob/11ce6ec532f385515c4f9545e1555fe4ee66e822/Dashboard_Screenshots/Profit%20and%20Product%20Insights.png)
-Includes:
-• KPIs — Net Profit, Profit Margin %, Production Cost  
-• Top 10 Products by Profit  
-• Profit by Category  
-• Profit by Subcategory  
-• Revenue vs Net Profit Analysis  
+## 📂 About the Dataset
+
+| Attribute | Description |
+|---|---|
+| Dataset | AdventureWorks |
+| Industry | Manufacturing & Retail |
+| Sales Period | 2010–2014 |
+| Total Orders | Approximately 28,000 |
+| Total Customers | Approximately 18,000 |
+| Product Categories | Bikes, Accessories and Clothing |
+| Master Table | master_sales |
+
+### Key Data Fields
+
+| Column Name | Description |
+|---|---|
+| SalesOrderNumber | Sales order identifier |
+| CustomerKey | Customer identifier |
+| Dates | Transaction date |
+| ProductName | Product name |
+| Category | Product category |
+| SubCategory | Product subcategory |
+| Region | Sales region |
+| Gender | Customer gender |
+| SalesAmount | Sales revenue |
+| ProductionCost | Product production cost |
+| Profit | Recorded profit |
 
 ---
-### BUSINESS INSIGHTS & KEY FINDINGS
 
-• Sales peaked in 2013 (~56% higher than previous years) and dropped sharply in 2014 due to incomplete data.  
+## 🛠️ Tools & Technologies
 
-• Revenue is heavily concentrated in the Bikes category, **contributing over 95% of total sales**, indicating minimal contribution from other categories.
-
-• Within Bikes, **Road Bikes (~15M) and Mountain Bikes (~10M) together generate nearly 85–90% of overall revenue**, making them the primary revenue drivers. 
-
-• Australia is the top-performing region (~9M), followed by Southwest (~5.7M) and Northwest (~3.6M), **collectively contributing more than half of total revenue**.  
-
-• Customer purchases are evenly split by gender (~50% male, ~50% female). So, Sales distribution across genders is nearly equal, indicating a balanced customer base.
-
----
-### RECOMMENDATIONS
-
-• Diversify product portfolio beyond Bikes  because Revenue is extremely concentrated in Bikes category , indicating heavy dependency on one category.
-
-• Strengthen marketing for underperforming categories.
-
-• Strengthen performance in underperforming regions because Top three regions together contribute over half of total revenue, highlighting geographic concentration. 
-
-• Investigate causes behind incomplete 2014 sales data .
-
-• Develop strategies for sustainable growth .
-
-• Expand successful bike segments while reducing dependency  
+| Tool | Application |
+|---|---|
+| Microsoft Excel | Data exploration, preparation and validation |
+| SQL | Data integration, analytical queries and aggregation |
+| Power BI | Data modeling, interactive dashboards and visualization |
+| DAX | KPI calculations and analytical measures |
+| GitHub | Project documentation and portfolio management |
 
 ---
-### RESULT & CONCLUSION
-This project successfully demonstrates an end-to-end data analytics workflow from raw data to business insights. It enables organizations to:
-- Understand revenue drivers
 
-- Identify profitable products
+## 🔄 Project Workflow
 
-- Monitor regional performance
+### 1. Data Exploration & Preparation – Excel
 
-- Detect risks in revenue concentration
+- Reviewed the source datasets and their structure.
+- Examined data types, missing values and inconsistencies.
+- Prepared data for further integration and analysis.
 
-- Support strategic decision-making
+### 2. Data Integration & Analysis – SQL
+
+- Integrated the required sales, product and customer information.
+- Prepared a consolidated master sales dataset.
+- Performed SQL queries and data aggregation.
+- Analyzed sales performance, product profitability and regional distribution.
+
+### 3. Dashboard Development – Power BI
+
+- Imported the master sales dataset into Power BI.
+- Developed reusable DAX measures.
+- Created three interactive analytical dashboard pages.
+- Implemented Year and Category slicers and page navigation.
+- Maintained a consistent layout with four KPIs and four charts on every page.
+
+### 4. Business Insights & Reporting
+
+- Interpreted sales and profitability patterns.
+- Identified high-performing regions and products.
+- Evaluated customer and order distribution.
+- Developed business recommendations based on analytical findings.
 
 ---
-### AUTHOR
-**Name** - Shaily Gupta  
-**Email** -shailygupta2529@gmail.com  
-**Linkedin** -https://www.linkedin.com/in/shailygupta05/
+
+## 📊 Key Performance Indicators (KPIs)
+
+### Executive Overview
+
+| KPI | Value |
+|---|---:|
+| Total Sales | 29M |
+| Total Profit | 12M |
+| Total Orders | 28K |
+| Total Customers | 18K |
+
+### Sales Analysis
+
+| KPI | Value |
+|---|---:|
+| Total Sales | 29M |
+| Total Orders | 28K |
+| Average Order Value | 1.06K |
+| Total Customers | 18K |
+
+### Profit & Product Insights
+
+| KPI | Value |
+|---|---:|
+| Total Sales | 29M |
+| Total Profit | 12M |
+| Profit Margin | 41.15% |
+| Total Production Cost | 17M |
+
+*Note: Values are rounded according to their display in the Power BI dashboard. M represents millions and K represents thousands.*
 
 ---
- Thank you for viewing this project!
 
+## 🧮 DAX Measures
+
+The dashboard uses seven core DAX measures for business performance analysis.
+
+```dax
+Total Sales =
+SUM(master_sales[SalesAmount])
+```
+
+```dax
+Total Profit =
+SUM(master_sales[Profit])
+```
+
+```dax
+Total Orders =
+DISTINCTCOUNT(master_sales[SalesOrderNumber])
+```
+
+```dax
+Total Customers =
+DISTINCTCOUNT(master_sales[CustomerKey])
+```
+
+```dax
+Profit Margin % =
+DIVIDE([Total Profit], [Total Sales])
+```
+
+```dax
+Avg Order Value =
+DIVIDE([Total Sales], [Total Orders])
+```
+
+```dax
+Total Production Cost =
+SUM(master_sales[ProductionCost])
+```
+
+---
+
+## 📈 Power BI Dashboard
+
+The Power BI dashboard consists of three analytical pages, each containing four KPI cards and four visualizations.
+
+### 1. Executive Overview
+
+Provides a consolidated view of business performance, including total sales, profit, orders and customers.
+
+**Visualizations:**
+
+- Sales Trend Over Time
+- Sales vs Profit
+- Orders by Region
+- Customers by Gender
+
+**Interactive Filters:**
+
+- Year
+- Product Category
+
+![Executive Overview](images/Executive_Overview_Final.png)
+
+---
+
+### 2. Sales Analysis Dashboard
+
+Evaluates sales performance across product categories, subcategories, geographical regions and individual products.
+
+**Visualizations:**
+
+- Sales by Category
+- Sales by Subcategory
+- Sales by Region
+- Top 5 Products by Sales
+
+![Sales Analysis Dashboard](images/Sales_Analysis_Final.png)
+
+---
+
+### 3. Profit & Product Insights Dashboard
+
+Evaluates business profitability, production costs, high-performing products and regional profit margins.
+
+**Visualizations:**
+
+- Profit by Category
+- Profit by Subcategory
+- Top 5 Products by Profit
+- Profit Margin % by Region
+
+![Profit and Product Insights](images/Profit_and_Product_Insights_Final.png)
+
+---
+
+## 💡 Key Business Insights
+
+### Overall Business Performance
+
+- The business recorded approximately **29 million in sales** and **12 million in profit**.
+- Approximately **28,000 distinct orders** were recorded across **18,000 distinct customers**.
+- The overall profit margin was **41.15%**.
+- The average order value was approximately **1,060**.
+
+### Sales Trends
+
+- **2013** recorded the highest annual sales of approximately **16.35 million**, with a profit of **6.77 million**.
+- Sales amounted to approximately **7.08 million in 2011** and **5.84 million in 2012**.
+- The dataset recorded considerably lower sales in 2010 and 2014. The completeness of these periods should be verified before interpreting the difference as business growth or decline.
+
+### Product Performance
+
+- The **Bikes** category contributed **96.46% of total sales**, representing the major revenue source.
+- Road Bikes generated approximately **15 million in sales**, followed by Mountain Bikes at **10 million**.
+- Mountain-200 Black, 46 was the highest-performing individual product by sales, generating approximately **1.37 million**.
+- All five top-performing products by sales belonged to Mountain-200 variants.
+
+### Regional Performance
+
+- Australia was the leading sales region, generating approximately **9.1 million in sales** and recording **6.7K orders**.
+- Southwest ranked second in sales, generating approximately **5.7 million**.
+- Australia, Southwest and Northwest were among the leading regions by order volume.
+
+### Profitability Insights
+
+- The Bikes category generated approximately **11.5 million in profit**, making it the largest contributor to overall profitability.
+- Road Bikes and Mountain Bikes contributed approximately **6 million** and **5 million** in profit, respectively.
+- Mountain-200 Black, 46 was also the highest-performing individual product by profit, generating approximately **0.63 million**.
+- Central recorded the highest displayed profit margin of approximately **45%**, although its sales and order volumes were comparatively low.
+- Higher profit margins do not necessarily indicate higher total profitability.
+
+### Customer Insights
+
+- The customer gender distribution was nearly balanced.
+- Male customers accounted for **50.59%**, while female customers accounted for **49.41%** of the displayed customer distribution.
+
+---
+
+## 📋 Business Recommendations
+
+- Maintain focus on high-performing product categories, particularly Bikes.
+- Monitor inventory and product demand for bestselling Mountain-200 variants.
+- Explore sales opportunities in Accessories and Clothing to reduce dependence on a single product category.
+- Evaluate opportunities to expand sales in regions with lower revenue contributions.
+- Monitor production costs and profit margins alongside total sales.
+- Consider sales volume and total profit when evaluating regional profitability.
+
+---
+
+## 🔍 Analytical Considerations
+
+- This project represents descriptive analysis of historical AdventureWorks data.
+- Dashboard values are rounded for presentation.
+- Order counts and customer counts are calculated using distinct identifiers.
+- Profitability is based on the Profit field available in the dataset and should not automatically be interpreted as net accounting profit.
+- Annual comparisons depend on the completeness of the data available for each year.
+
+---
+
+## 🏆 Project Outcome & Conclusion
+
+This project demonstrates an end-to-end business intelligence workflow, from data preparation and SQL-based analysis to DAX calculations and interactive Power BI dashboard development.
+
+The dashboard provides a structured view of overall business performance, sales trends, product profitability and customer distribution.
+
+The analysis identifies high-performing products and regions, highlights revenue concentration and supports informed business discussions related to sales strategies, product management and profitability.
+
+---
+
+## 📁 Repository Structure
+
+```text
+adventureworks_business_performance_analysis_excel_sql_powerbi/
+│
+├── dashboard/
+│   └── Power BI Dashboard
+│
+├── data/
+│   └── AdventureWorks Datasets
+│
+├── images/
+│   ├── Executive_Overview_Final.png
+│   ├── Sales_Analysis_Final.png
+│   └── Profit_and_Product_Insights_Final.png
+│
+├── report/
+│   └── Project Report
+│
+├── scripts/
+│   └── SQL Scripts
+│
+└── README.md
+```
+
+---
+
+## 🚀 How to Use This Project
+
+1. Download or clone the repository.
+2. Explore the AdventureWorks datasets.
+3. Execute the relevant SQL scripts.
+4. Open the Power BI dashboard in Power BI Desktop.
+5. Explore the dashboard pages using the interactive navigation and filters.
+6. Review the project documentation and business insights.
+
+---
+
+## 👩‍💻 Skills Demonstrated
+
+- Data Cleaning & Preparation
+- Exploratory Data Analysis
+- SQL Queries & Data Integration
+- Data Modeling
+- DAX Measures
+- KPI Development
+- Power BI Dashboard Development
+- Sales & Profitability Analysis
+- Business Intelligence
+- Data Visualization & Reporting
+
+---
+
+## 👤 Author
+
+**Shaily Gupta**
+
+Data Analyst | Excel | SQL | Power BI
+
+- [LinkedIn](https://www.linkedin.com/in/shailygupta05/)
+- [GitHub](https://github.com/shailygupta-05)
